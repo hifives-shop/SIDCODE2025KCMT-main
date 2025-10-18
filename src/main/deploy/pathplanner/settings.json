@@ -1,0 +1,42 @@
+{
+  "robotWidth": 0.89,
+  "robotLength": 0.89,
+  "holonomicMode": true,
+  "pathFolders": [
+    "DPOV-R-L4x2-12",
+    "DPOV-R-L4x2-2",
+    "DPOV-R-L4x2-4",
+    "DPOV-L-L4x2-10"
+  ],
+  "autoFolders": [
+    "DPOV-L4-10",
+    "DPOV-L4-12",
+    "DPOV-L4-2",
+    "DPOV-L4-4"
+  ],
+  "defaultMaxVel": 3.0,
+  "defaultMaxAccel": 3.0,
+  "defaultMaxAngVel": 540.0,
+  "defaultMaxAngAccel": 720.0,
+  "defaultNominalVoltage": 12.0,
+  "robotMass": 62.142,
+  "robotMOI": 8.204,
+  "robotTrackwidth": 0.5588,
+  "driveWheelRadius": 0.0508,
+  "driveGearing": 6.122448979591837,
+  "maxDriveSpeed": 16.0,
+  "driveMotorType": "krakenX60",
+  "driveCurrentLimit": 111.0,
+  "wheelCOF": 1.7,
+  "flModuleX": 0.289,
+  "flModuleY": 0.289,
+  "frModuleX": 0.289,
+  "frModuleY": -0.289,
+  "blModuleX": -0.289,
+  "blModuleY": 0.289,
+  "brModuleX": -0.289,
+  "brModuleY": -0.289,
+  "bumperOffsetX": 0.0,
+  "bumperOffsetY": 0.0,
+  "robotFeatures": []
+}

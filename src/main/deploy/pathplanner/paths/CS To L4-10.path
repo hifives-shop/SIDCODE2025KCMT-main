@@ -1,0 +1,54 @@
+{
+  "version": "2025.0",
+  "waypoints": [
+    {
+      "anchor": {
+        "x": 1.2,
+        "y": 7.95
+      },
+      "prevControl": null,
+      "nextControl": {
+        "x": 1.3915111107797447,
+        "y": 7.789303097578365
+      },
+      "isLocked": false,
+      "linkedName": "Ending of L4-10 To CS"
+    },
+    {
+      "anchor": {
+        "x": 4.865,
+        "y": 5.0
+      },
+      "prevControl": {
+        "x": 4.697717348410285,
+        "y": 5.1857862063693485
+      },
+      "nextControl": null,
+      "isLocked": false,
+      "linkedName": null
+    }
+  ],
+  "rotationTargets": [],
+  "constraintZones": [],
+  "pointTowardsZones": [],
+  "eventMarkers": [],
+  "globalConstraints": {
+    "maxVelocity": 3.0,
+    "maxAcceleration": 3.0,
+    "maxAngularVelocity": 540.0,
+    "maxAngularAcceleration": 720.0,
+    "nominalVoltage": 12.0,
+    "unlimited": false
+  },
+  "goalEndState": {
+    "velocity": 0,
+    "rotation": -118.00000000000001
+  },
+  "reversed": false,
+  "folder": "DPOV-L-L4x2-10",
+  "idealStartingState": {
+    "velocity": 0,
+    "rotation": 130.0
+  },
+  "useDefaultConstraints": true
+}
